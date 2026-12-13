@@ -30,6 +30,20 @@ git clone https://github.com/Vsesla/omarchy-snowfall.git ~/.config/omarchy/plugi
 omarchy plugin enable hp_cp3018ua.snowfall
 ```
 
+## Uninstall
+
+Remove the plugin using the Omarchy CLI:
+
+```bash
+omarchy plugin remove hp_cp3018ua.snowfall
+```
+
+Or disable it without removing the files:
+
+```bash
+omarchy plugin disable hp_cp3018ua.snowfall
+```
+
 ## Files
 
 - `manifest.json` — Omarchy plugin manifest (`bar-widget`)
