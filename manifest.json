@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hp_cp3018ua.snowfall",
+  "name": "TUI Snowfall",
+  "version": "1.0.0",
+  "author": "hp_cp3018ua",
+  "description": "TUI-style desktop snowfall overlay with speed, density, and direction wheel controls",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "TUI Snowfall",
+    "description": "TUI-style desktop snowfall overlay with speed, density, and direction wheel controls",
+    "category": "Fun",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

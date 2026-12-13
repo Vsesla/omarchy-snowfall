@@ -1,0 +1,18 @@
+{
+  "tooltip.on": "TUI Snowfall: On (click for settings)",
+  "tooltip.off": "TUI Snowfall: Off (click for settings)",
+  "title": "TUI Snowfall",
+  "toggle.label": "Snowfall",
+  "toggle.on": "On",
+  "toggle.off": "Off",
+  "speed.label": "Fall speed",
+  "speed.strong": "Strong",
+  "speed.medium": "Medium",
+  "speed.weak": "Weak",
+  "speed.small": "Small",
+  "amount.label": "Snow amount",
+  "amount.many": "Many",
+  "amount.medium": "Medium",
+  "amount.small": "Small",
+  "direction.label": "Snow direction"
+}

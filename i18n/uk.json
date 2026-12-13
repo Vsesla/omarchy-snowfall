@@ -1,0 +1,18 @@
+{
+  "tooltip.on": "Снігопад TUI: Увімкнено (натисніть для налаштувань)",
+  "tooltip.off": "Снігопад TUI: Вимкнено (натисніть для налаштувань)",
+  "title": "Снігопад TUI",
+  "toggle.label": "Снігопад",
+  "toggle.on": "Увімк",
+  "toggle.off": "Вимк",
+  "speed.label": "Швидкість падіння снігу",
+  "speed.strong": "Сильний",
+  "speed.medium": "Середній",
+  "speed.weak": "Слабкий",
+  "speed.small": "Малий",
+  "amount.label": "Кількість снігу",
+  "amount.many": "Багато",
+  "amount.medium": "Середній",
+  "amount.small": "Малий",
+  "direction.label": "Напрямок снігу"
+}
